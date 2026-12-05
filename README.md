@@ -1,4 +1,4 @@
 # ajeet
 this is my first repository 
 <br>
-author - ajeet
+author - ajeet thakur 
